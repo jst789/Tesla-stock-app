@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Skull and Crossbones</title>
+  <g>
+    <!-- Crossbones -->
+    <g opacity="0.9">
+      <rect x="10" y="56" width="108" height="8" transform="rotate(25 64 60)"/>
+      <rect x="10" y="64" width="108" height="8" transform="rotate(-25 64 68)"/>
+    </g>
+    <!-- Skull -->
+    <circle cx="64" cy="44" r="28" />
+    <!-- Eyes -->
+    <circle cx="52" cy="40" r="6" fill="white"/>
+    <circle cx="76" cy="40" r="6" fill="white"/>
+    <!-- Nose -->
+    <path d="M64 44 l-5 8 h10 z" fill="white"/>
+    <!-- Teeth -->
+    <rect x="48" y="58" width="32" height="8" fill="white"/>
+    <line x1="56" y1="58" x2="56" y2="66" stroke="black" stroke-width="2"/>
+    <line x1="64" y1="58" x2="64" y2="66" stroke="black" stroke-width="2"/>
+    <line x1="72" y1="58" x2="72" y2="66" stroke="black" stroke-width="2"/>
+  </g>
+</svg>
